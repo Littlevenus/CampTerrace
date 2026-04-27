@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Map</title>
+
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7f6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        #map-container {
+            height: 600px;
+            max-width: 1200px;
+            margin: auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        #map {
+            height: 100%;
+            width: 100%;
+        }
+
+        .shop-link-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 12px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 8px 14px;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            background: #2c3e50;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #34495e;
+        }
+    </style>
+
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+
+        const text = {
+
+            th: {
+                title: "สถานที่ลานกางเต็นท์ยอดนิยมในประเทศไทย",
+                location: "สถานที่",
+                cost: "ราคา",
+                date: "วันที่",
+                detail: "ดูรายละเอียด",
+                currency: "บาท"
+            },
+
+            en: {
+                title: "Popular Camping Places in Thailand",
+                location: "Location",
+                cost: "Cost",
+                date: "Date",
+                detail: "View Detail",
+                currency: "Baht"
+            },
+
+            cn: {
+                title: "泰国热门露营地",
+                location: "地点",
+                cost: "价格",
+                date: "日期",
+                detail: "查看详情",
+                currency: "泰铢"
+            }
+
+        };
+
+    </script>
+
+</head>
+
+<body>
+
+    <h1 id="title"></h1>
+
+    <div style="text-align:center; margin-bottom:10px;">
+        <button onclick="changeLanguage('th')">ไทย</button>
+        <button onclick="changeLanguage('en')">English</button>
+        <button onclick="changeLanguage('cn')">中文</button>
+    </div>
+
+    <div id="map-container">
+        <div id="map"></div>
+    </div>
+
+    <script>
+
+        let map;
+        let activeInfoWindow;
+
+        let currentLanguage = localStorage.getItem("lang") || "th";
+
+        function changeLanguage(lang) {
+
+            localStorage.setItem("lang", lang);
+            location.reload();
+
+        }
+
+        function initMap() {
+
+            document.getElementById("title").innerText = text[currentLanguage].title;
+
+            map = new google.maps.Map(
+                document.getElementById("map"),
+                {
+                    center: { lat: 13.736717, lng: 100.523186 },
+                    zoom: 6
+                }
+            );
+
+            loadPlaces();
+
+        }
+
+        function loadPlaces() {
+
+            fetch("campsite.json")
+                .then(response => response.json())
+                .then(data => {
+
+                    data.forEach(place => {
+                        createMarker(place);
+                    });
+
+                });
+
+        }
+
+        function createMarker(place) {
+
+            const marker = new google.maps.Marker({
+
+                position: { lat: place.lat, lng: place.lng },
+                map: map,
+                title: place.name[currentLanguage],
+                animation: google.maps.Animation.DROP,
+
+                icon:{
+                    url:"8488042.png",
+                    scaledSize:new google.maps.Size(40,40)
+                }
+
+            });
+
+            const contentString = `
+
+<div>
+    <h3>${place.name[currentLanguage]}</h3>
+
+    <p>📍 ${text[currentLanguage].location}: ${place.location[currentLanguage]}</p>
+
+    <p>💰 ${text[currentLanguage].cost}: ${place.cost} ${text[currentLanguage].currency}</p>
+
+    <p>📅 ${text[currentLanguage].date}: ${place.date}</p>
+
+    <a href="${place.link}" target="_blank" class="shop-link-btn">
+        ${text[currentLanguage].detail}
+    </a>
+
+</div>
+
+`;
+
+            const infowindow = new google.maps.InfoWindow({
+                content: contentString
+            });
+
+            marker.addListener("click", () => {
+
+                if (activeInfoWindow) {
+                    activeInfoWindow.close();
+                }
+
+                infowindow.open(map, marker);
+
+                activeInfoWindow = infowindow;
+
+                map.setZoom(10);
+                map.panTo(marker.getPosition());
+
+            });
+
+        }
+
+    </script>
+
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCnrK9jEBxxgmz3l91LETAGZ4yJHJR0JEY&callback=initMap">
+    </script>
+
+</body>
+
+</html>

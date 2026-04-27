@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Map API</title>
+</head>
+
+<body>
+
+<h2>แผนที่</h2>
+
+<div id="map" style="height:500px;"></div>
+
+<script>
+function initMap(){
+
+const location = {lat:19.1985873,lng:101.0803208};
+
+const map = new google.maps.Map(
+document.getElementById("map"),
+{
+zoom:15,
+center:location
+});
+
+const marker = new google.maps.Marker({
+position:location,
+map:map
+});
+
+}
+</script>
+
+<script async defer
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3767.9224940624786!2d101.0803208!3d19.1985873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3127d8cfaee383f1%3A0x578fb741e7590321!2z4Lit4Li44LiX4Lii4Liy4LiZ4LmB4Lir4LmI4LiH4LiK4Liy4LiV4Li04LiU4Lit4Lii4Lig4Li54LiE4Liy!5e0!3m2!1sth!2sth!4v1772542091553!5m2!1sth!2sth=AIzaSyBhg4iku5SfsNFIn3jg0ANnyZ7QWxOLlkg&callback=initMap">
+</script>
+
+</body>
+</html>

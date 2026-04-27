@@ -1,0 +1,210 @@
+[
+    {
+        "id": 0,
+        "name": {
+            "th": "อุทยานแห่งชาติภูคา",
+            "en": "Phu Kha National Park",
+            "cn": "普卡国家公园"
+        },
+        "location": {
+            "th": "จ.น่าน",
+            "en": "Nan Province",
+            "cn": "楠府"
+        },
+        "lat": 19.19879,
+        "lng": 101.08026,
+        "cost": "400",
+        "date": "05-03-2026",
+        "link": "https://www.facebook.com/p/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B9%80%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%A0%E0%B8%B9%E0%B8%84%E0%B8%B2-Doi-Phu-Kha-National-Park-61557782597546/"
+    },
+    {
+        "id": 1,
+        "name": {
+            "th": "น้ำตกห้วยแม่ขมิ้น",
+            "en": "Huai Mae Khamin Waterfall",
+            "cn": "惠美钦瀑布"
+        },
+        "location": {
+            "th": "จ.กาญจนบุรี",
+            "en": "Kanchanaburi Province",
+            "cn": "北碧府"
+        },
+        "lat": 14.638415318569152, 
+        "lng": 98.98664742699397,
+        "cost": "300",
+        "date": "05-03-2026",
+        "link": "https://www.facebook.com/KhueanSrinagarindraNationalPark/?locale=th_TH"
+    },
+    {
+        "id": 2,
+        "name": {
+        "th": "อุทยานแห่งชาติคลองลาน",
+        "en": "Khlong Lan National Park",
+        "cn": "康蓝国家公园"
+        },
+        "location": {
+        "th": "จ.กำแพงเพชร",
+        "en": "Kamphaeng Phet Province",
+        "cn": "甘烹碧府"
+        },
+        "lat": 16.14164,
+        "lng": 99.27979,
+        "cost": "285",
+        "date": "05-03-2026",
+        "link": "https://www.facebook.com/KhlongLanNationalPark/?locale=th_TH"
+    },
+    {
+        "id": 3,
+
+        "name": {
+        "th": "อุทยานแห่งชาติป่าหินงาม",
+        "en": "Pa Hin Ngam National Park",
+        "cn": "帕欣岩国家公园"
+        },
+
+        "location": {
+        "th": "จ.ชัยภูมิ",
+        "en": "Chaiyaphum Province",
+        "cn": "猜也奔"
+        },
+
+        "lat": 15.63181,
+        "lng": 101.39385,
+
+        "cost": "70",
+        "date": "05-03-2026",
+        "link": "https://www.facebook.com/PaHinNgamnationnalpark/?locale=th_TH"
+    },
+    {
+        "id": 4,
+
+        "name": {
+        "th": "อุทยานแห่งชาติภูสอยดาว",
+        "en": "Phu Soi Dao National Park",
+        "cn": "普索伊道国家公园"
+        },
+
+        "location": {
+        "th": "จ.พิษณุโลก",
+        "en": "Phitsanulok Province",
+        "cn": "彭世洛府"
+        },
+
+        "lat": 17.698697583678303,
+        "lng": 100.94640955283784,
+
+        "cost": "500",
+        "date": "06-03-2026",
+        "link": "https://www.facebook.com/phusoidao07/?locale=th_TH"
+    },
+    {
+        "id": 5,
+
+        "name": {
+        "th": "Conlan camp",
+        "en": "Conlan camp",
+        "cn": "Conlan 营"
+        },
+
+        "location": {
+        "th": "จ.นครนายก",
+        "en": "Nakhon-Nayok Province",
+        "cn": "那空那育府"
+        },
+
+        "lat": 14.23427,
+        "lng": 101.29334,
+
+        "cost": "150",
+        "date": "06-03-2026",
+        "link": "https://what-the-camp.com/camps/conlan-camp-%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%99%E0%B9%81%E0%B8%84%E0%B8%A1%E0%B8%9B%E0%B9%8C"
+    },
+    {
+        "id": 6,
+
+        "name": {
+        "th": "บ้านไร่ 3 พอ",
+        "en": "Baanrai 3 Phor",
+        "cn": "三够农庄"
+        },
+
+        "location": {
+        "th": "จ.นครราชสีมา",
+        "en": "Nakhon-Ratchasima Province",
+        "cn": "呵叻府"
+        },
+
+        "lat": 14.66663,
+        "lng": 101.40645,
+
+        "cost": "200",
+        "date": "06-03-2026",
+        "link": "https://www.facebook.com/Baanrai3phor/?locale=th_TH"
+    },
+    {
+        "id": 7,
+
+        "name": {
+        "th": "ลานกางเต็นท์ สันป่าเกี๊ยะ",
+        "en": "San Pa Kia Camping Ground",
+        "cn": "San Pa Kia 露营地"
+        },
+
+        "location": {
+        "th": "จ.เชียงใหม่",
+        "en": "Chiangmai Province",
+        "cn": "清邁府"
+        },
+
+        "lat": 19.32457,
+        "lng": 98.82846,
+
+        "cost": "150",
+        "date": "07-03-2026",
+        "link": "https://www.facebook.com/doimaetaman/?locale=th_TH"
+    },
+    {
+        "id": 8,
+
+        "name": {
+        "th": "คีรีดาราคาเฟ่แอนด์แคมป์ปิ้ง",
+        "en": "Keeree Dara Cafe & Camping",
+        "cn": "Keeree Dara 咖啡店 & 营"
+        },
+
+        "location": {
+        "th": "จ.ชลบุรี",
+        "en": "Chonburi Province",
+        "cn": "春武里府"
+        },
+
+        "lat": 13.16985,
+        "lng": 101.08470,
+
+        "cost": "250",
+        "date": "07-03-2026",
+        "link": "https://www.facebook.com/keereedaracafeandcamping/?locale=th_TH"
+    },
+    {
+        "id": 9,
+
+        "name": {
+        "th": "CULTIGO by witheetrang",
+        "en": "CULTIGO by witheetrang",
+        "cn": "CULTIGO by witheetrang"
+        },
+
+        "location": {
+        "th": "จ.ตรัง",
+        "en": "Trang Province",
+        "cn": "董里府"
+        },
+
+        "lat": 7.76546,
+        "lng": 99.65299,
+
+        "cost": "250",
+        "date": "07-03-2026",
+        "link": "https://www.facebook.com/cultigo.th/"
+ }
+]
